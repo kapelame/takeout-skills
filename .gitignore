@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# uv
+.uv/
+
+# local gateway state (orders / qr / credentials)
+.config/
+*.local.json

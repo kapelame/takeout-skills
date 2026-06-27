@@ -1,0 +1,140 @@
+{
+  "platform": "luckin-coffee",
+  "platform_name": "瑞幸咖啡 Luckin Coffee",
+  "currency": "CNY",
+  "note": "Mock 菜单,价格/品名仅供演示,非瑞幸官方数据。真实接入时由真实后端替换。",
+  "option_groups": {
+    "temperature": {
+      "label": "温度",
+      "choices": ["热", "冰", "去冰", "少冰"],
+      "default": "热"
+    },
+    "sugar": {
+      "label": "糖度",
+      "choices": ["标准糖", "少糖", "半糖", "微糖", "无糖"],
+      "default": "标准糖"
+    },
+    "size": {
+      "label": "规格",
+      "choices": ["中杯", "大杯"],
+      "default": "大杯"
+    }
+  },
+  "categories": [
+    { "id": "coffee", "name": "精品咖啡" },
+    { "id": "latte", "name": "拿铁系列" },
+    { "id": "frappe", "name": "冰沙/奶茶" },
+    { "id": "non_coffee", "name": "非咖啡" },
+    { "id": "food", "name": "轻食/小食" }
+  ],
+  "items": [
+    {
+      "sku_id": "L001",
+      "name": "生椰拿铁",
+      "category": "latte",
+      "price": 19.0,
+      "options": ["temperature", "sugar", "size"],
+      "tags": ["招牌", "热销"],
+      "desc": "椰乳与浓缩的经典组合"
+    },
+    {
+      "sku_id": "L002",
+      "name": "丝绒拿铁",
+      "category": "latte",
+      "price": 20.0,
+      "options": ["temperature", "sugar", "size"],
+      "tags": ["热销"],
+      "desc": "绵密奶香丝绒口感"
+    },
+    {
+      "sku_id": "L003",
+      "name": "标准美式",
+      "category": "coffee",
+      "price": 15.0,
+      "options": ["temperature", "size"],
+      "tags": ["经典"],
+      "desc": "醇厚黑咖,清爽提神"
+    },
+    {
+      "sku_id": "L004",
+      "name": "拿铁",
+      "category": "latte",
+      "price": 18.0,
+      "options": ["temperature", "sugar", "size"],
+      "tags": ["经典"],
+      "desc": "意式浓缩 + 鲜牛奶"
+    },
+    {
+      "sku_id": "L005",
+      "name": "卡布奇诺",
+      "category": "coffee",
+      "price": 18.0,
+      "options": ["temperature", "sugar", "size"],
+      "tags": [],
+      "desc": "浓缩 + 奶泡 + 牛奶 1:1:1"
+    },
+    {
+      "sku_id": "L006",
+      "name": "陨石拿铁",
+      "category": "latte",
+      "price": 21.0,
+      "options": ["temperature", "sugar", "size"],
+      "tags": ["新品"],
+      "desc": "黑糖珍珠风味拿铁"
+    },
+    {
+      "sku_id": "L007",
+      "name": "茉莉花香拿铁",
+      "category": "latte",
+      "price": 20.0,
+      "options": ["temperature", "sugar", "size"],
+      "tags": ["新品"],
+      "desc": "茉莉花茶底 + 拿铁"
+    },
+    {
+      "sku_id": "L008",
+      "name": "西瓜多多冰萃",
+      "category": "frappe",
+      "price": 22.0,
+      "options": ["sugar", "size"],
+      "tags": ["夏日限定"],
+      "desc": "冰萃咖啡遇上西瓜果肉"
+    },
+    {
+      "sku_id": "L009",
+      "name": "杨枝甘露轻乳茶",
+      "category": "non_coffee",
+      "price": 19.0,
+      "options": ["sugar", "size"],
+      "tags": ["非咖啡"],
+      "desc": "芒果西柚 + 轻乳茶,无咖啡因"
+    },
+    {
+      "sku_id": "L010",
+      "name": "抹茶拿铁",
+      "category": "non_coffee",
+      "price": 20.0,
+      "options": ["temperature", "sugar", "size"],
+      "tags": ["非咖啡"],
+      "desc": "宇治抹茶 + 鲜牛奶"
+    },
+    {
+      "sku_id": "L011",
+      "name": "厚乳可颂",
+      "category": "food",
+      "price": 9.9,
+      "options": [],
+      "tags": ["小食"],
+      "desc": "黄油可颂,层层酥脆"
+    },
+    {
+      "sku_id": "L012",
+      "name": "美式坚果蛋糕",
+      "category": "food",
+      "price": 12.0,
+      "options": [],
+      "tags": ["小食"],
+      "desc": "搭配咖啡的经典甜点"
+    }
+  ]
+}

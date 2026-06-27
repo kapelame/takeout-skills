@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "takeout-gateway": {
+      "command": "uv",
+      "args": ["run", "/Users/kape/src/takeout-skills/gateway/server.py"],
+      "env": {
+        "TAKEOUT_BACKEND": "luckin"
+      }
+    }
+  }
+}
